@@ -8,3 +8,4 @@ const  picked = scents[randomindex];
 const result = document.getElementById("scent-result");
 result.textContent = `오늘의 추천 향은 '${picked}'입니다.`;
 }
+
