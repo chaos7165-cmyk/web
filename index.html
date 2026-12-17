@@ -49,7 +49,8 @@ target="_blank">GO TO VESPERA</a>
 <!-- 2026.12.17 -->
 <hr>
 <h3>나만의 맞춤 향 찾기</h3>
-<input type="text" id="userInput" placeholder="밤 또는 아침을 입력해 보세요">
+<input type="text" id="mood-input" placeholder="밤 또는 아침을 입력해 보세요"
+onkeydown="if (event.key === 'Enter') findMyScent()">
 <button onclick="findMyScent()"> 향 추천 확인</button>
 <p id="mood-result"></p>
 <!-- 2026.12.17 -->
