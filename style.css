@@ -74,7 +74,7 @@ body {transition: background-color 0.5s, color 0.5s;}
 body.morning-theme {background-color: #fff8f0; color: #2e294e;}
 /* 아침 단어를 입렵했을때 적용될 밝은 테마*/
 
-body.morning-theme section {background-color: #e8f5e9; color: 1b5e20; border-color: 1b5e20;}
+body.morning-theme section {background-color: #e8f5e9; color: #1b5e20; border-color: #1b5e20;}
 /* 아침 단어를 입렵했을때 적용될 밝은 테마*/
 
 section {
