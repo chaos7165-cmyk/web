@@ -66,8 +66,10 @@
     /* 바탕화면의 색 */
     color: #ff4400;
     /* vespera...등 글자의 색 */
-    transition: background-color 0.5s, color 0.5s;
   }
+
+body {transition: background-color 0.5s, color 0.5s;}
+
 
 section {
   /* 박스의 옵션 */
